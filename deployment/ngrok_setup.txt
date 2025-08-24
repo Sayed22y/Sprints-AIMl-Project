@@ -1,0 +1,6 @@
+
+Install: pip install pyngrok
+Set token: ngrok config add-authtoken YOUR_TOKEN
+Run app: streamlit run ui/app.py
+Expose: ngrok http 8501
+Share the HTTPS URL shown by ngrok.
